@@ -48,7 +48,7 @@ No installer is required. Keep the DLLs and plugin folders next to the executabl
 
 ### macOS Apple Silicon
 
-Download the Apple Silicon DMG from the latest release and drag the app to Applications. The community build is ad-hoc signed but is not Apple-notarized, so macOS may require **Right click → Open** the first time.
+Download the Apple Silicon DMG from the latest release and drag the app to Applications. The first time, on macOS 14, right-click the app and choose **Open**. On macOS 15 or newer, open the app once, then go to **System Settings > Privacy & Security** and choose **Open Anyway**.
 
 The current macOS binary targets **macOS 14+** on Apple Silicon (M1/M2/M3/M4 and newer ARM64 Macs). The release DMG is checksum-verified, strict ad-hoc code-signature verified, and smoke-tested by mounting the DMG and launching the packaged app through macOS LaunchServices.
 
@@ -72,7 +72,7 @@ Use the **M+** button beside the navigation controls to import timeline markers.
 - CSV files including common columns such as `Marker Name`, `In`, `Time`, `Timecode`, `Frame`, `Seconds`, `Description` and `FPS`.
 - JSON as either an array of marker objects or `{ "fps": 60, "markers": [...] }`. Marker time can be supplied as `timeUs`, `timeMs`, `seconds`, `frame`, `in`, `time`, or `timecode`.
 
-Imported markers are session-local and do not replace Avidemux's A/B selection markers. They appear as marker lines on the seek bar and waveform. Use **M◀ / M▶** or **Alt+Left / Alt+Right** to jump to the previous or next imported marker.
+Import your marker file again each time you open a video. Imported markers work next to Avidemux's A/B selection markers. They appear as marker lines on the seek bar and waveform. Use **M◀ / M▶** or **Alt+Left / Alt+Right** to jump to the previous or next imported marker.
 
 ## Patch notes
 
